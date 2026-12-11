@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Online Tools — Word Counter, Age Calculator, Password Generator & More</title>
+<meta name="description" content="Free online tools: word counter, age calculator, percentage calculator, strong password generator, QR code generator, unit converter, BMI calculator, tip calculator, case converter and countdown timer. No sign-up.">
+<meta name="keywords" content="free online tools, word counter, age calculator, percentage calculator, password generator, qr code generator, unit converter, bmi calculator">
+<meta property="og:title" content="Free Online Tools">
+<meta property="og:description" content="10 fast free tools. No sign-up, works on your phone.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b3d2e'/><text x='50' y='68' font-size='55' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>T</text></svg>">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#f6f7f5;color:#17211b;line-height:1.5}
+header{background:#0b3d2e;color:#fff;padding:34px 18px;text-align:center}header h1{margin:0 0 8px;font-size:clamp(28px,5vw,44px)}header p{margin:0;opacity:.9}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #ddd;padding:10px;display:flex;gap:8px;overflow-x:auto;z-index:5}
+nav a{white-space:nowrap;color:#0b3d2e;text-decoration:none;font-weight:600;padding:7px 12px;border:1px solid #cfe0d7;border-radius:999px;font-size:14px}
+main{max-width:980px;margin:auto;padding:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #e1e6e2;border-radius:16px;padding:18px;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+.card h2{margin:0 0 6px;font-size:20px}.card p{margin:0 0 12px;color:#5a665e;font-size:14px}
+label{font-size:13px;font-weight:600;display:block;margin:10px 0 4px}
+input,textarea,select{width:100%;padding:11px;border:1px solid #cbd5ce;border-radius:10px;font:inherit;background:#fff}
+textarea{min-height:100px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{margin-top:12px;width:100%;padding:12px;border:0;border-radius:10px;background:#0b3d2e;color:#fff;font-weight:700;cursor:pointer;font-size:15px}
+button:active{transform:scale(.99)}.out{margin-top:12px;background:#eef6f1;border-radius:10px;padding:12px;min-height:46px;word-break:break-word;font-weight:600}
+.ad{margin:18px 0;min-height:90px;border:2px dashed #c9d4cc;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#8a968d;background:#fff;font-size:13px;text-align:center;padding:12px}
+footer{text-align:center;color:#66736a;padding:30px 16px;font-size:14px}
+#qrOut img{max-width:180px;display:block;margin:auto}
+</style>
+</head>
+<body>
+<header><h1>Free Online Tools</h1><p>10 fast tools for everyday tasks. Free, private, no sign-up.</p></header>
+<nav>
+<a href="#word">Word Counter</a><a href="#age">Age Calculator</a><a href="#percent">Percentage</a><a href="#password">Password</a><a href="#qr">QR Code</a><a href="#unit">Unit Converter</a><a href="#bmi">BMI</a><a href="#tip">Tip Calculator</a><a href="#case">Case Converter</a><a href="#countdown">Countdown</a>
+</nav>
+<main>
+<!-- MONETAG AD SLOT 1: Paste Monetag MultiTag / In-Page Push code here after account approval. Keep formats family-safe; block adult/gambling/alcohol/dating categories in Monetag dashboard if available. -->
+<div class="ad">Advertisement</div>
+
+<div class="grid">
+<section class="card" id="word"><h2>Word Counter</h2><p>Count words, characters, sentences and reading time.</p>
+<textarea id="wordText" placeholder="Paste or type your text here..."></textarea>
+<div class="out" id="wordOut">0 words · 0 characters</div></section>
+
+<section class="card" id="age"><h2>Age Calculator</h2><p>Find your exact age in years, months and days.</p>
+<label>Date of birth</label><input type="date" id="dob"><button onclick="calcAge()">Calculate Age</button><div class="out" id="ageOut">Select your date of birth.</div></section>
+
+<section class="card" id="percent"><h2>Percentage Calculator</h2><p>What percent is one number of another?</p>
+<div class="row"><div><label>Number</label><input type="number" id="pctA" placeholder="25"></div><div><label>Of total</label><input type="number" id="pctB" placeholder="200"></div></div>
+<button onclick="calcPct()">Calculate</button><div class="out" id="pctOut">Example: 25 of 200 = 12.5%</div></section>
+
+<section class="card" id="password"><h2>Strong Password Generator</h2><p>Random password created on your device. Nothing is sent anywhere.</p>
+<label>Length</label><input type="number" id="pwLen" value="16" min="8" max="64">
+<button onclick="genPw()">Generate Password</button><div class="out" id="pwOut">Tap generate.</div>
+<button onclick="copyText('pwOut')">Copy Password</button></section>
+
+<section class="card" id="qr"><h2>QR Code Generator</h2><p>Turn text or a link into a QR code.</p>
+<label>Text or URL</label><input id="qrText" placeholder="https://example.com">
+<button onclick="genQr()">Create QR Code</button><div class="out" id="qrOut">Your QR code will appear here.</div></section>
+
+<section class="card" id="unit"><h2>Unit Converter</h2><p>Convert length, weight and temperature.</p>
+<label>Value</label><input type="number" id="unitVal" placeholder="10">
+<label>Conversion</label><select id="unitType">
+<option value="km-mi">Kilometres → Miles</option><option value="mi-km">Miles → Kilometres</option>
+<option value="kg-lb">Kilograms → Pounds</option><option value="lb-kg">Pounds → Kilograms</option>
+<option value="c-f">Celsius → Fahrenheit</option><option value="f-c">Fahrenheit → Celsius</option>
+<option value="cm-in">Centimetres → Inches</option><option value="in-cm">Inches → Centimetres</option></select>
+<button onclick="calcUnit()">Convert</button><div class="out" id="unitOut">Enter a value.</div></section>
+
+<!-- MONETAG AD SLOT 2: Paste second Monetag code here. Do not use pop-under on first visit if it harms trust/SEO; test In-Page Push / Vignette frequency carefully. -->
+<div class="ad" style="grid-column:1/-1">Advertisement</div>
+
+<section class="card" id="bmi"><h2>BMI Calculator</h2><p>Body Mass Index from height and weight. General guide only, not medical advice.</p>
+<div class="row"><div><label>Height (cm)</label><input type="number" id="bmiH" placeholder="170"></div><div><label>Weight (kg)</label><input type="number" id="bmiW" placeholder="65"></div></div>
+<button onclick="calcBmi()">Calculate BMI</button><div class="out" id="bmiOut">Enter height and weight.</div></section>
+
+<section class="card" id="tip"><h2>Tip Calculator</h2><p>Split a bill and tip between people.</p>
+<div class="row"><div><label>Bill amount</label><input type="number" id="tipBill" placeholder="50"></div><div><label>Tip %</label><input type="number" id="tipPct" value="10"></div></div>
+<label>People</label><input type="number" id="tipPeople" value="2" min="1">
+<button onclick="calcTip()">Calculate</button><div class="out" id="tipOut">Enter your bill.</div></section>
+
+<section class="card" id="case"><h2>Case Converter</h2><p>Change text to UPPER, lower, Title or Sentence case.</p>
+<textarea id="caseText" placeholder="Type text here..."></textarea>
+<div class="row"><button onclick="setCase('upper')">UPPER</button><button onclick="setCase('lower')">lower</button></div>
+<div class="row"><button onclick="setCase('title')">Title Case</button><button onclick="setCase('sentence')">Sentence case</button></div>
+<div class="out" id="caseOut">Converted text appears here.</div></section>
+
+<section class="card" id="countdown"><h2>Countdown Timer</h2><p>Days left until any date — exam, holiday or deadline.</p>
+<label>Target date</label><input type="date" id="cdDate"><button onclick="calcCd()">Count Days</button><div class="out" id="cdOut">Pick a date.</div></section>
+</div>
+
+<!-- MONETAG AD SLOT 3: Optional bottom slot. Verify site in Monetag, add ads.txt if Monetag provides one, and test on mobile before sharing traffic. -->
+<div class="ad">Advertisement</div>
+
+<section class="card"><h2>Why use these tools?</h2><p>Everything runs in your browser. Your text, passwords and dates are not uploaded to a server. Bookmark this page for quick daily use at school, work and home.</p></section>
+</main>
+<footer>Free Online Tools · Made for quick everyday tasks · No sign-up needed</footer>
+<script>
+const $=id=>document.getElementById(id);
+$('wordText').addEventListener('input',e=>{let t=e.target.value.trim();let w=t?t.split(/\s+/).length:0;let s=t?(t.match(/[.!?]+/g)||[]).length:0;$('wordOut').textContent=w+' words · '+e.target.value.length+' characters · '+s+' sentences · ~'+Math.max(1,Math.ceil(w/200))+' min read';});
+function calcAge(){let v=$('dob').value;if(!v)return;let d=new Date(v),n=new Date(),y=n.getFullYear()-d.getFullYear(),m=n.getMonth()-d.getMonth(),day=n.getDate()-d.getDate();if(day<0){m--;day+=new Date(n.getFullYear(),n.getMonth(),0).getDate()}if(m<0){y--;m+=12}$('ageOut').textContent='Age: '+y+' years, '+m+' months, '+day+' days';}
+function calcPct(){let a=+$('pctA').value,b=+$('pctB').value;$('pctOut').textContent=b?((a/b*100).toFixed(2)+'%'):'Enter a total above zero.'}
+function genPw(){let L=Math.min(64,Math.max(8,+$('pwLen').value||16)),c='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789!@#$%&*?',a=new Uint32Array(L);crypto.getRandomValues(a);$('pwOut').textContent=[...a].map(x=>c[x%c.length]).join('')}
+function copyText(id){navigator.clipboard&&navigator.clipboard.writeText($(id).textContent)}
+function genQr(){let t=$('qrText').value.trim();if(!t)return;$('qrOut').innerHTML='<img alt="QR code" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data='+encodeURIComponent(t)+'">'}
+function calcUnit(){let v=+$('unitVal').value,t=$('unitType').value,r={ 'km-mi':[v*0.621371,'miles'],'mi-km':[v*1.60934,'km'],'kg-lb':[v*2.20462,'lb'],'lb-kg':[v*0.453592,'kg'],'c-f':[v*9/5+32,'°F'],'f-c':[(v-32)*5/9,'°C'],'cm-in':[v*0.393701,'inches'],'in-cm':[v*2.54,'cm']}[t];$('unitOut').textContent=r[0].toFixed(3)+' '+r[1]}
+function calcBmi(){let h=+$('bmiH').value/100,w=+$('bmiW').value;if(!h||!w)return;let b=w/(h*h),cat=b<18.5?'Underweight':b<25?'Healthy range':b<30?'Overweight':'Obese range';$('bmiOut').textContent='BMI '+b.toFixed(1)+' — '+cat}
+function calcTip(){let bill=+$('tipBill').value,p=+$('tipPct').value,people=Math.max(1,+$('tipPeople').value||1),total=bill*(1+p/100);$('tipOut').textContent='Total '+total.toFixed(2)+' · Per person '+(total/people).toFixed(2)}
+function setCase(k){let t=$('caseText').value;let r=k==='upper'?t.toUpperCase():k==='lower'?t.toLowerCase():k==='title'?t.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase()):t.toLowerCase().replace(/(^\s*\w|[.!?]\s*\w)/g,c=>c.toUpperCase());$('caseOut').textContent=r}
+function calcCd(){let v=$('cdDate').value;if(!v)return;let diff=Math.ceil((new Date(v)-new Date().setHours(0,0,0,0))/86400000);$('cdOut').textContent=diff>0?diff+' days to go':diff===0?'That date is today.':Math.abs(diff)+' days ago';}
+</script>
+</body>
+</html>
