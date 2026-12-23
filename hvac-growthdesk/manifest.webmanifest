@@ -1,1 +1,17 @@
-{"background_color": "#0a2540", "display": "standalone", "icons": [{"purpose": "any", "sizes": "any", "src": "icon.svg", "type": "image/svg+xml"}], "name": "HVAC GrowthDesk", "short_name": "GrowthDesk", "start_url": ".", "scope": ".", "theme_color": "#0a2540"}
+{
+  "background_color": "#0a2540",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "name": "HVAC GrowthDesk DEMO",
+  "short_name": "GrowthDesk DEMO",
+  "start_url": ".",
+  "scope": ".",
+  "theme_color": "#0a2540"
+}

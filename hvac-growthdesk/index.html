@@ -1,7 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HVAC GrowthDesk — Stop Losing HVAC Leads</title><meta name="description" content="Capture enquiries, organize your sales pipeline, manage follow-ups and grow your HVAC business.">
+<title>HVAC GrowthDesk DEMO — Private Pilot Preview</title><meta name="description" content="DEMO private pilot preview of HVAC GrowthDesk lead pipeline. Not production. Access by invitation only."><meta name="robots" content="noindex,nofollow">
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a2540"><link rel="apple-touch-icon" href="icon.svg">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#0a2540;background:#f6f9fc}
 header{position:sticky;top:0;background:#0a2540;color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;z-index:5}
@@ -15,54 +14,61 @@ label{font-weight:600;font-size:14px}.hide{display:none}.price{font-size:36px;fo
 table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px solid #e3ebf5;text-align:left;font-size:14px}
 .kpi{font-size:32px;font-weight:800}.muted{color:#5b6b7f}footer{padding:30px;text-align:center;color:#5b6b7f}
 #qr{background:#fff;padding:12px;display:inline-block;border-radius:12px}code{word-break:break-all;background:#eef3fa;padding:8px;border-radius:8px;display:block}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #4da3ff;outline-offset:2px}
+.badge.alt{background:#fff3d6;color:#7a5200}.pipeline{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.pipeline span{background:#eef3fa;border-radius:20px;padding:5px 12px;font-size:13px;font-weight:700}
+@media(max-width:640px){table{font-size:13px}td,th{padding:7px}}
 @media(max-width:640px){.hero{padding:32px 20px}header .ghost{display:none}}
 </style></head><body>
-<header><div class="logo">HVAC <span>GrowthDesk</span></div><div><button class="ghost" id="installBtn">Install App</button> <button onclick="show('auth')">Login</button></div></header>
+<header><div class="logo">HVAC <span>GrowthDesk</span> <span class="badge">DEMO</span></div><div><button class="ghost" id="installBtn">Install App</button> <button onclick="show('auth')">Authorized Login</button></div></header>
 <main class="wrap">
 <section id="home">
-<div class="hero"><h1>Stop Losing HVAC Leads. Start Managing Every Opportunity.</h1>
-<p>Capture enquiries, organize your sales pipeline, manage follow-ups, and understand your business growth from one simple platform.</p>
-<button onclick="show('auth')">Start Free Demo</button> <a class="btn" style="background:#fff;color:#0a2540" href="#pricing">See Pricing</a></div>
+<div class="hero"><p><span class="badge">DEMO — PRIVATE PILOT PREVIEW</span></p><h1>Stop Losing HVAC Leads. Start Managing Every Opportunity.</h1>
+<p>Capture enquiries, organize your sales pipeline, and manage follow-ups from one simple workspace.</p><p><strong>Demo only — not production.</strong> Fictional data only. Do not enter real customer data. Access is by invitation only; there is no public registration.</p>
+<a class="btn" href="#demo-request">Request a Private Demonstration</a> <a class="btn" style="background:#fff;color:#0a2540" href="#pricing">See Pricing</a></div>
 <div class="grid">
-<div class="card"><h3>📥 Lead Capture</h3><p>Custom enquiry forms with source tracking, ZIP/postcode validation and consent.</p></div>
-<div class="card"><h3>🧭 Sales Pipeline</h3><p>NEW → CONTACTED → ESTIMATE SENT → WON / LOST. Nothing slips through.</p></div>
-<div class="card"><h3>⏰ Follow-up Manager</h3><p>Reminders, overdue flags and estimate follow-ups for your team.</p></div>
-<div class="card"><h3>⭐ Review Manager</h3><p>Honest review requests with templates and tracking. Never fake reviews.</p></div>
-<div class="card"><h3>📊 Analytics</h3><p>Conversion rate, lead sources and recorded sales value from real data.</p></div>
-<div class="card"><h3>🔐 Authenticator Login</h3><p>Secure OTP from your authenticator app. No passwords to leak.</p></div>
+<div class="card"><h3>Lead Inbox (Demo)</h3><p>Add fictional leads, search them, and update status in this browser only.</p></div>
+<div class="card"><h3>Sales Pipeline (Demo)</h3><p>NEW → CONTACTED → ESTIMATE SENT → WON / LOST. Nothing slips through.</p></div>
+<div class="card"><h3>Dashboard KPIs (Demo)</h3><p>Total, new, won, and recorded demo sales value computed from the fictional leads shown.</p></div>
+<div class="card"><h3>Authorized Demo Login</h3><p>Invitation-only authenticator code for already-authorized demo users. No public registration or self-setup.</p></div>
+<div class="card"><h3>Planned for Production</h3><p>Follow-up tasks, reminders, and team assignment are planned — not in this demo.</p></div>
+<div class="card"><h3>Planned for Production</h3><p>Honest review requests and fuller analytics are planned — not in this demo. Never fake reviews.</p></div>
 </div>
-<h2 id="pricing">Pricing</h2><div class="grid">
-<div class="card"><h3>Starter</h3><div class="price">$99<span class="muted" style="font-size:16px">/mo</span></div><p>Lead capture, pipeline, follow-ups, 3 users.</p></div>
-<div class="card"><span class="badge">POPULAR</span><h3>Growth</h3><div class="price">$199<span class="muted" style="font-size:16px">/mo</span></div><p>Reviews, analytics, marketing drafts, 10 users.</p></div>
-<div class="card"><h3>Pro</h3><div class="price">$399<span class="muted" style="font-size:16px">/mo</span></div><p>Multi-location, advanced reports, priority support.</p></div>
-</div><p class="muted">Pilot pricing. Billing is not live yet — no card is taken on this site. UK: £79 / £159 / £319.</p>
-<div class="card"><h3>Book a Demo</h3><form onsubmit="event.preventDefault();alert('Thank you. We will contact you.');this.reset()">
-<label>Name</label><input required><label>Business email</label><input type="email" required><label>Company</label><input required><button>Request Demo</button></form></div>
+<h2 id="pricing">Proposed Pilot Pricing</h2><div class="grid">
+<div class="card"><h3>Starter</h3><div class="price">$99<span class="muted" style="font-size:16px">/mo</span></div><p>Planned: lead capture, pipeline, follow-ups, 3 users.</p></div>
+<div class="card"><span class="badge alt">Recommended pilot</span><h3>Growth</h3><div class="price">$199<span class="muted" style="font-size:16px">/mo</span></div><p>Planned: reviews, analytics, marketing drafts, 10 users.</p></div>
+<div class="card"><h3>Pro</h3><div class="price">$399<span class="muted" style="font-size:16px">/mo</span></div><p>Planned: multi-location, advanced reports, priority support.</p></div>
+</div><p class="muted">Proposed pilot pricing only. Billing is not live — no card or payment is taken on this demo site, and no account is activated here. UK: £79 / £159 / £319.</p>
+<div class="card" id="demo-request"><h3>Request a Private Demonstration</h3>
+<p class="muted"><strong>Demo notice:</strong> this form is not connected yet. Submitting it sends and stores nothing. Please message Muhammad Kashif directly on LinkedIn to request a private demonstration.</p>
+<form onsubmit="demoRequest(event)">
+<label for="drName">Name</label><input id="drName" required maxlength="100" autocomplete="name">
+<label for="drEmail">Business email</label><input id="drEmail" type="email" required maxlength="254" autocomplete="email">
+<label for="drCompany">Company</label><input id="drCompany" required maxlength="120" autocomplete="organization">
+<label for="drCountry">Country</label><select id="drCountry" required><option value="">Select country</option><option>United States</option><option>United Kingdom</option><option>Other</option></select>
+<label for="drWeb">Website (optional)</label><input id="drWeb" type="url" maxlength="300" placeholder="https://">
+<label for="drInq">Business inquiry</label><textarea id="drInq" required maxlength="1000" rows="4"></textarea>
+<button>Request Private Demonstration</button><p id="demoMsg" class="muted" role="status"></p></form></div>
 </section>
 
 <section id="auth" class="hide"><div class="card" style="max-width:520px;margin:auto">
-<h2>Login with Authenticator OTP</h2>
-<div id="setupBox">
-<p class="muted">First time? Enter your email, scan the QR with Google Authenticator / Authy, then enter the 6-digit code.</p>
-<label>Email</label><input id="email" type="email" placeholder="you@company.com">
-<button onclick="setupOTP()">Set up Authenticator</button>
-<div id="qrWrap" class="hide"><p>Scan this QR:</p><div id="qr"></div><p>Manual key:</p><code id="secretOut"></code></div>
-</div>
-<label>6-digit code</label><input id="code" inputmode="numeric" maxlength="6" placeholder="123456">
+<h2>Authorized Demo Login</h2>
+<p class="muted"><strong>DEMO — invitation only.</strong> There is no public registration and no authenticator self-setup on this page. Already-authorized demo users: enter your email and the current 6-digit code from your authenticator app. This browser demo is not production security — do not enter real customer data.</p>
+<label for="email">Email</label><input id="email" type="email" maxlength="254" autocomplete="username" placeholder="you@company.com">
+<label for="code">6-digit code</label><input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="123456">
 <button onclick="login()">Login</button> <button class="ghost" style="color:#0a2540;border-color:#cbd8e6" onclick="show('home')">Back</button>
-<p id="authMsg" class="muted"></p></div></section>
+<p id="authMsg" class="muted" role="status"></p></div></section>
 
 <section id="app" class="hide">
-<h2>Dashboard <span class="badge">PILOT</span></h2>
+<h2>Dashboard <span class="badge">DEMO</span></h2><p class="muted">Fictional demo data stored only in this browser. Not production — do not enter real customer data.</p>
 <div class="grid" id="kpis"></div>
 <div class="card"><h3>Add Lead</h3><form onsubmit="addLead(event)">
-<div class="grid"><div><label>Customer name</label><input id="ln" required></div><div><label>Phone</label><input id="lp"></div>
-<div><label>Service</label><select id="ls"><option>AC Repair</option><option>Heating Repair</option><option>New Installation</option><option>Maintenance</option></select></div>
-<div><label>Job value ($)</label><input id="lv" type="number" value="0"></div></div><button>Add Lead</button></form></div>
-<div class="card"><h3>Lead Inbox</h3><input id="search" placeholder="Search leads..." oninput="render()"><div style="overflow:auto"><table><thead><tr><th>Name</th><th>Service</th><th>Value</th><th>Status</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="grid"><div><label for="ln">Customer name</label><input id="ln" required maxlength="100"></div><div><label for="lp">Phone</label><input id="lp" maxlength="40"></div>
+<div><label for="ls">Service</label><select id="ls"><option>AC Repair</option><option>Heating Repair</option><option>New Installation</option><option>Maintenance</option><option>Other</option></select></div>
+<div><label for="lv">Job value ($)</label><input id="lv" type="number" value="0" min="0" max="10000000" step="1"></div></div><button>Add Lead</button></form></div>
+<div class="card"><h3>Lead Inbox</h3><label for="search">Search leads</label><input id="search" placeholder="Search name, phone or service..." oninput="render()"><label for="statusFilter">Filter by status</label><select id="statusFilter" onchange="render()"><option>ALL</option><option>NEW</option><option>CONTACTED</option><option>ESTIMATE SENT</option><option>WON</option><option>LOST</option></select><div class="pipeline" id="pipeline" aria-label="Pipeline counts"></div><div style="overflow:auto"><table><thead><tr><th>Name</th><th>Service</th><th>Value</th><th>Status</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></div>
 <button class="ghost" style="color:#0a2540;border-color:#cbd8e6" onclick="logout()">Logout</button>
 </section>
-</main><footer>HVAC GrowthDesk — Capture More Leads. Follow Up Smarter. Grow Your HVAC Business.<br>No guaranteed sales or rankings. Demo data is labeled.</footer>
+</main><footer>HVAC GrowthDesk — Capture More Leads. Follow Up Smarter. Grow Your HVAC Business.<br>DEMO private pilot preview — not production. No public registration. Billing is not live. No guaranteed sales or rankings. Demo data is fictional and labeled.</footer>
 <script>
 let deferred;addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
 installBtn.onclick=async()=>{if(deferred){deferred.prompt()}else alert('On phone: browser menu → Add to Home Screen / Install app.')};
@@ -70,32 +76,40 @@ if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
 function show(id){['home','auth','app'].forEach(x=>document.getElementById(x).classList.toggle('hide',x!==id));scrollTo(0,0)}
 // TOTP
 const B32='ABCDEFGHIJKLMNOPQRSTUVWXYZ234567';
-function b32enc(bytes){let bits=0,val=0,out='';for(const b of bytes){val=(val<<8)|b;bits+=8;while(bits>=5){out+=B32[(val>>>(bits-5))&31];bits-=5}}if(bits>0)out+=B32[(val<<(5-bits))&31];return out}
 function b32dec(s){let bits=0,val=0,out=[];for(const c of s.replace(/=+$/,'')){val=(val<<5)|B32.indexOf(c);bits+=5;if(bits>=8){out.push((val>>>(bits-8))&255);bits-=8}}return new Uint8Array(out)}
 async function totp(secret,offset=0){const counter=Math.floor(Date.now()/30000)+offset;const buf=new ArrayBuffer(8);new DataView(buf).setBigUint64(0,BigInt(counter));
 const key=await crypto.subtle.importKey('raw',b32dec(secret),{name:'HMAC',hash:'SHA-1'},false,['sign']);
 const sig=new Uint8Array(await crypto.subtle.sign('HMAC',key,buf));const o=sig[19]&15;
 const code=((sig[o]&127)<<24|(sig[o+1]<<16)|(sig[o+2]<<8)|sig[o+3])%1000000;return String(code).padStart(6,'0')}
-function setupOTP(){const email=document.getElementById('email').value.trim();if(!email.includes('@'))return authMsg.textContent='Enter a valid email.';
-let secret=localStorage.getItem('gd_secret_'+email);
-if(!secret){const b=new Uint8Array(20);crypto.getRandomValues(b);secret=b32enc(b);localStorage.setItem('gd_secret_'+email,secret);localStorage.setItem('gd_email',email)}
-qrWrap.classList.remove('hide');secretOut.textContent=secret;qr.innerHTML='';
-new QRCode(qr,{text:`otpauth://totp/HVAC%20GrowthDesk:${encodeURIComponent(email)}?secret=${secret}&issuer=HVAC%20GrowthDesk&digits=6&period=30`,width:200,height:200});
-authMsg.textContent='Scan QR, then enter the code from your authenticator.'}
-async function login(){const email=(document.getElementById('email').value.trim()||localStorage.getItem('gd_email')||'');
-const secret=localStorage.getItem('gd_secret_'+email);if(!secret)return authMsg.textContent='Set up authenticator first with your email.';
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function demoRequest(e){e.preventDefault();demoMsg.textContent='Not sent: this demo form is not connected yet, so nothing was sent or stored. Please message Muhammad Kashif directly on LinkedIn to request a private demonstration.'}
+const LOCK_KEY='gd_login_lock',MAX_FAILS=5,LOCK_MS=5*60*1000,SESSION_MS=30*60*1000;
+function lockState(){try{return JSON.parse(localStorage.getItem(LOCK_KEY)||'{}')}catch{return{}}}
+async function login(){const email=document.getElementById('email').value.trim().toLowerCase();
 const entered=document.getElementById('code').value.trim();
-for(const off of[-1,0,1]){if(await totp(secret,off)===entered){sessionStorage.setItem('gd_session',email);show('app');render();return}}
-authMsg.textContent='Wrong or expired code. Try the current code.'}
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return authMsg.textContent='Enter a valid email.';
+if(!/^\d{6}$/.test(entered))return authMsg.textContent='Enter the current 6-digit code.';
+const lock=lockState();
+if(lock.until&&Date.now()<lock.until)return authMsg.textContent='Too many failed attempts. Try again in '+Math.ceil((lock.until-Date.now())/60000)+' minute(s).';
+const secret=localStorage.getItem('gd_secret_'+email);
+let ok=false;
+if(secret){for(const off of[-1,0,1]){if(await totp(secret,off)===entered){ok=true;break}}}
+if(ok){localStorage.removeItem(LOCK_KEY);sessionStorage.setItem('gd_session',JSON.stringify({email,exp:Date.now()+SESSION_MS}));document.getElementById('code').value='';show('app');render();return}
+const fails=(lock.fails||0)+1;
+if(fails>=MAX_FAILS){localStorage.setItem(LOCK_KEY,JSON.stringify({fails:0,until:Date.now()+LOCK_MS}));authMsg.textContent='Too many failed attempts. Login is locked for 5 minutes.'}
+else{localStorage.setItem(LOCK_KEY,JSON.stringify({fails}));authMsg.textContent='Invalid email or code. '+(MAX_FAILS-fails)+' attempt(s) left before a 5-minute lock.'}}
 function logout(){sessionStorage.removeItem('gd_session');show('home')}
 // Leads
-let leads=JSON.parse(localStorage.getItem('gd_leads')||'null');
+const STATUSES=['NEW','CONTACTED','ESTIMATE SENT','WON','LOST'];
+const SERVICES=['AC Repair','Heating Repair','New Installation','Maintenance','Other'];
+function cleanLead(l){return{n:String(l?.n||'').slice(0,100),p:String(l?.p||'').slice(0,40),s:SERVICES.includes(l?.s)?l.s:'Other',v:Math.min(10000000,Math.max(0,Number(l?.v)||0)),st:STATUSES.includes(l?.st)?l.st:'NEW'}}
+let leads=null;try{const parsed=JSON.parse(localStorage.getItem('gd_leads')||'null');if(Array.isArray(parsed))leads=parsed.map(cleanLead)}catch{}
 if(!leads){leads=[{n:'Demo — Sarah Miller',p:'555-0101',s:'AC Repair',v:450,st:'NEW'},{n:'Demo — James Carter',p:'555-0102',s:'New Installation',v:6800,st:'ESTIMATE SENT'},{n:'Demo — Priya Shah',p:'555-0103',s:'Maintenance',v:180,st:'WON'}];save()}
 function save(){localStorage.setItem('gd_leads',JSON.stringify(leads))}
-function addLead(e){e.preventDefault();leads.unshift({n:ln.value,p:lp.value,s:ls.value,v:+lv.value||0,st:'NEW'});save();e.target.reset();render()}
-function setStatus(i,st){leads[i].st=st;save();render()}
-function render(){const q=(search.value||'').toLowerCase();const won=leads.filter(l=>l.st==='WON');
-kpis.innerHTML=[['Total Leads',leads.length],['New',leads.filter(l=>l.st==='NEW').length],['Won',won.length],['Recorded Sales','$'+won.reduce((a,l)=>a+l.v,0).toLocaleString()]].map(x=>`<div class="card"><div class="kpi">${x[1]}</div><div class="muted">${x[0]}</div></div>`).join('');
-rows.innerHTML=leads.map((l,i)=>({l,i})).filter(({l})=>(l.n+l.s).toLowerCase().includes(q)).map(({l,i})=>`<tr><td>${l.n}<br><span class="muted">${l.p||''}</span></td><td>${l.s}</td><td>$${l.v.toLocaleString()}</td><td><select onchange="setStatus(${i},this.value)">${['NEW','CONTACTED','ESTIMATE SENT','WON','LOST'].map(s=>`<option ${s===l.st?'selected':''}>${s}</option>`).join('')}</select></td><td><button onclick="leads.splice(${i},1);save();render()">✕</button></td></tr>`).join('')}
-if(sessionStorage.getItem('gd_session')){show('app');render()}
+function addLead(e){e.preventDefault();leads.unshift(cleanLead({n:ln.value.trim(),p:lp.value.trim(),s:ls.value,v:lv.value,st:'NEW'}));save();e.target.reset();render()}
+function setStatus(i,st){if(leads[i]&&STATUSES.includes(st)){leads[i].st=st;save();render()}}
+function render(){const q=(search.value||'').toLowerCase();const sf=document.getElementById('statusFilter')?.value||'ALL';pipeline.innerHTML=STATUSES.map(s=>`<span>${esc(s)}: ${leads.filter(l=>l.st===s).length}</span>`).join('');const won=leads.filter(l=>l.st==='WON');
+kpis.innerHTML=[['Total Leads',leads.length],['New',leads.filter(l=>l.st==='NEW').length],['Won',won.length],['Recorded Sales','$'+won.reduce((a,l)=>a+l.v,0).toLocaleString()]].map(x=>`<div class="card"><div class="kpi">${esc(x[1])}</div><div class="muted">${esc(x[0])}</div></div>`).join('');
+const visible=leads.map((l,i)=>({l,i})).filter(({l})=>(sf==='ALL'||l.st===sf)&&(l.n+l.p+l.s).toLowerCase().includes(q)).map(({l,i})=>`<tr><td>${esc(l.n)}<br><span class="muted">${esc(l.p)}</span></td><td>${esc(l.s)}</td><td>$${esc(l.v.toLocaleString())}</td><td><select aria-label="Lead status" onchange="setStatus(${i},this.value)">${STATUSES.map(s=>`<option ${s===l.st?'selected':''}>${esc(s)}</option>`).join('')}</select></td><td><button aria-label="Delete lead" onclick="if(confirm('Delete this demo lead?')){leads.splice(${i},1);save();render()}">Delete</button></td></tr>`).join('');rows.innerHTML=visible||'<tr><td colspan="5" class="muted">No leads match. Add a fictional demo lead above.</td></tr>'}
+try{const sess=JSON.parse(sessionStorage.getItem('gd_session')||'null');if(sess&&sess.exp>Date.now()){show('app');render()}else sessionStorage.removeItem('gd_session')}catch{sessionStorage.removeItem('gd_session')}
 </script></body></html>
