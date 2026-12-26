@@ -1,38 +1,145 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BellaPharma Beauty Center — Appointment Request Demo</title>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BellaPharma Beauty Center — Appointment Request</title>
+<meta name="description" content="Request an appointment at BellaPharma Beauty Center, ladies-only salon in Al Barsha 3, Dubai. Hair, nails, facials, lashes and brows, daily 11 AM–10 PM.">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#171114;color:#f7efe9}
-.wrap{max-width:980px;margin:auto;padding:28px 18px 48px}
-.badge{display:inline-block;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#2b171d;background:#e8b4b8;padding:8px 12px;border-radius:999px;font-weight:700}
-h1{font-size:clamp(36px,6vw,62px);line-height:1.02;margin:18px 0 10px;font-weight:500}
-h1 em{color:#e8b4b8}.sub{font-family:Arial,sans-serif;color:#d8c8c4;font-size:17px;line-height:1.6;max-width:680px}
-.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;margin-top:28px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
-.card{background:#22181d;border:1px solid #453038;border-radius:22px;padding:24px}
-.card h2{margin:0 0 14px;font-size:24px;font-weight:500}.card p,.card li{font-family:Arial,sans-serif;color:#d8c8c4;line-height:1.6}
-ul{padding-left:18px}label{display:block;font-family:Arial,sans-serif;font-size:14px;margin:14px 0;color:#f0dfda}
-input,select,textarea{width:100%;margin-top:7px;padding:13px 14px;border-radius:12px;border:1px solid #5a414b;background:#171114;color:#fff;font-size:16px}
-button{width:100%;padding:15px;border:0;border-radius:12px;background:#c94f6d;color:#fff;font-size:16px;font-weight:700;cursor:pointer;margin-top:8px}
-.note{font-family:Arial,sans-serif;font-size:13px;color:#b9a5a1;line-height:1.5}
-#done{display:none;background:#233324;border:1px solid #4d7a52;border-radius:14px;padding:16px;font-family:Arial,sans-serif;margin-top:16px;line-height:1.6}
-</style></head><body><main class="wrap">
-<span class="badge">Demo concept — not live booking</span>
+:root{--plum:#3d1230;--rose:#c2185b;--rose2:#e91e63;--blush:#fff0f5;--cream:#fffaf6;--gold:#c9a24b;--ink:#2b1822;--muted:#7a5a68;--line:#f3d7e0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:linear-gradient(160deg,#fff7fa 0%,#ffeef5 45%,#fff8ec 100%)}
+.top{background:linear-gradient(90deg,var(--plum),var(--rose));color:#fff;text-align:center;padding:10px 16px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.wrap{max-width:1120px;margin:auto;padding:28px 18px 56px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch;margin-top:10px}
+.panel{background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:28px;box-shadow:0 24px 60px rgba(194,24,91,.14)}
+.intro{padding:42px 40px;position:relative;overflow:hidden}
+.intro:before{content:"";position:absolute;inset:auto -90px -120px auto;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,#ffd1e3,transparent 68%)}
+.eyebrow{color:var(--rose);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:12px}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(38px,5.4vw,64px);line-height:1.02;margin:14px 0 12px;color:var(--plum);font-weight:600}
+h1 em{color:var(--rose);font-style:italic}
+.lead{font-size:18px;line-height:1.65;color:var(--muted);max-width:560px;position:relative;z-index:1}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0;position:relative;z-index:1}
+.chip{background:var(--blush);border:1px solid var(--line);color:var(--plum);padding:9px 14px;border-radius:999px;font-weight:650;font-size:14px}
+.chip b{color:var(--gold)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;z-index:1}
+.fact{border-top:2px solid var(--gold);padding-top:12px}
+.fact small{display:block;color:var(--rose);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:11px;margin-bottom:6px}
+.fact p{margin:0;line-height:1.55;color:#4a2b39}
+.form{padding:34px 32px}
+.form h2{font-family:Georgia,serif;font-size:30px;margin:0 0 8px;color:var(--plum)}
+.form .sub{color:var(--muted);line-height:1.55;margin:0 0 22px}
+label{display:block;font-weight:700;font-size:14px;margin:16px 0 7px;color:var(--plum)}
+input,select,textarea{width:100%;padding:14px 15px;border:1.5px solid var(--line);border-radius:14px;background:#fff;font:inherit;color:var(--ink);outline:none;transition:.2s}
+input:focus,select:focus,textarea:focus{border-color:var(--rose2);box-shadow:0 0 0 4px rgba(233,30,99,.12)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+button{width:100%;margin-top:24px;padding:16px;border:0;border-radius:16px;background:linear-gradient(90deg,var(--rose),var(--rose2));color:#fff;font-size:17px;font-weight:800;cursor:pointer;box-shadow:0 14px 30px rgba(194,24,91,.28)}
+button:hover{filter:brightness(1.06)}
+.note{font-size:13px;color:var(--muted);line-height:1.55;text-align:center;margin-top:14px}
+.success{display:none;margin-top:18px;background:#eafaf1;border:1px solid #b9e7c9;color:#14532d;padding:16px;border-radius:14px;line-height:1.55}
+.success a{color:#0b6b3a;font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.step{padding:24px}
+.step span{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--rose),var(--gold));color:#fff;font-weight:800;margin-bottom:12px}
+.step h3{margin:0 0 8px;color:var(--plum)} .step p{margin:0;color:var(--muted);line-height:1.6}
+footer{text-align:center;color:var(--muted);padding:28px 10px 0;line-height:1.7}
+footer a{color:var(--rose);font-weight:700;text-decoration:none}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.intro{padding:34px 26px}.form{padding:30px 24px}.steps{grid-template-columns:1fr}.facts,.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">Demo concept — your team confirms every appointment</div>
+<main class="wrap">
+<section class="hero">
+<div class="panel intro">
+<div class="eyebrow">Ladies-only salon · Al Barsha 3, Dubai</div>
 <h1>BellaPharma<br><em>Beauty Center</em></h1>
-<p class="sub">Ladies-only salon inside Union Coop Hypermarket, Hessa Street, Al Barsha 3, Dubai. Open daily 11 AM–10 PM.</p>
+<p class="lead">Hair, nails, facials, lashes and brows — all in one calm ladies-only salon. Tell us what you would like, and our team will confirm your treatment, price and time before your visit.</p>
+<div class="chips">
+<span class="chip"><b>✦</b> Hair colour</span><span class="chip"><b>✦</b> Extensions</span><span class="chip"><b>✦</b> Nails</span><span class="chip"><b>✦</b> Facials</span><span class="chip"><b>✦</b> Lashes</span><span class="chip"><b>✦</b> Brows</span>
+</div>
+<div class="facts">
+<div class="fact"><small>Visit us</small><p>Inside Union Coop Hypermarket, Ground Floor, Shop G01, Hessa Street, Al Barsha 3, Dubai</p></div>
+<div class="fact"><small>Open daily</small><p>11 AM – 10 PM<br>Call or WhatsApp<br><strong>+971 52 974 5513</strong></p></div>
+<div class="fact"><small>Parking</small><p>2 free parking hours per day listed by PARKONIC; charges apply afterwards.</p></div>
+<div class="fact"><small>Good to know</small><p>Enter through the ground-floor glass doors, then turn left for the salon.</p></div>
+</div>
+</div>
+
+<form class="panel form" id="requestForm">
+<h2>Request your appointment</h2>
+<p class="sub">Share a few details first, so we can confirm the right treatment and time for you. No instant booking — our team replies to confirm.</p>
+
+<label for="name">Your name</label>
+<input id="name" required autocomplete="name" placeholder="e.g. Fatima Ahmed">
+
+<label for="phone">Phone / WhatsApp</label>
+<input id="phone" required autocomplete="tel" inputmode="tel" placeholder="+971 ...">
+
+<label for="treatment">Treatment</label>
+<select id="treatment" required>
+<option value="">Choose a treatment</option>
+<option>Hair colour</option><option>Hair extensions</option><option>Hair styling / cut</option>
+<option>Nails</option><option>Facial</option><option>Lashes</option><option>Brows</option>
+<option>Not sure — please advise me</option>
+</select>
+
 <div class="grid">
-<section class="card"><h2>Request your visit</h2>
-<p>Tell us the treatment and your preferred time first. The BellaPharma team confirms price and availability before your visit — no instant-booking promise.</p>
-<ul><li>Hair colour &amp; extensions</li><li>Nails, facials, lashes &amp; brows</li><li>Ground floor, Shop G01</li><li>Call / WhatsApp +971 52 974 5513</li></ul>
-<p class="note">This demo shows how a client request can arrive complete — treatment, notes and preferred time in one message — instead of several WhatsApp questions.</p></section>
-<section class="card"><h2>Appointment request</h2>
-<form id="f">
-<label>Your name<input required placeholder="Full name"></label>
-<label>Phone / WhatsApp<input required placeholder="+971 ..."></label>
-<label>Treatment<select required><option value="">Choose treatment</option><option>Hair colour</option><option>Hair extensions</option><option>Nails</option><option>Facial</option><option>Lashes</option><option>Brows</option><option>Other</option></select></label>
-<label>Preferred day &amp; time<input required placeholder="e.g. Saturday, 4 PM"></label>
-<label>Notes for the team<textarea rows="3" placeholder="Current hair, shade, first visit, anything we should know"></textarea></label>
-<button type="submit">Send request (demo)</button>
-<div id="done">Thank you — in the live version this request goes straight to the BellaPharma team, who confirm your time and price first.</div>
-</form></section></div></main>
-<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('done').style.display='block';});</script>
-</body></html>
+<div><label for="day">Preferred day</label><input id="day" type="date" required></div>
+<div><label for="time">Preferred time</label>
+<select id="time" required><option value="">Choose time</option>
+<option>11 AM – 1 PM</option><option>1 PM – 3 PM</option><option>3 PM – 5 PM</option>
+<option>5 PM – 7 PM</option><option>7 PM – 9 PM</option><option>Flexible — advise me</option></select></div>
+</div>
+
+<label for="visit">Is this your first visit?</label>
+<select id="visit"><option>Yes, first visit</option><option>No, I have visited before</option></select>
+
+<label for="notes">Anything we should know?</label>
+<textarea id="notes" rows="3" placeholder="Current hair colour, length, nail shade, allergies, photo inspiration..."></textarea>
+
+<button type="submit">Send appointment request</button>
+<p class="note">This demo prepares your request for WhatsApp. The BellaPharma team confirms price and time before your visit.</p>
+<div class="success" id="success"></div>
+</form>
+</section>
+
+<section class="steps">
+<div class="panel step"><span>1</span><h3>Tell us your treatment</h3><p>Choose hair, nails, facial, lashes or brows, and add any notes or inspiration.</p></div>
+<div class="panel step"><span>2</span><h3>We confirm first</h3><p>Our team checks availability and confirms your price and appointment time.</p></div>
+<div class="panel step"><span>3</span><h3>Relax and enjoy</h3><p>Arrive at Shop G01 inside Union Coop, Al Barsha 3 — we will take care of the rest.</p></div>
+</section>
+
+<footer>
+<strong>BellaPharma Beauty Center</strong> · Al Barsha 3, Dubai · Daily 11 AM–10 PM<br>
+<a href="tel:+971529745513">+971 52 974 5513</a> · <a href="mailto:info@bellapharma.ae">info@bellapharma.ae</a>
+</footer>
+</main>
+<script>
+const day=document.getElementById('day');
+day.min=new Date().toISOString().slice(0,10);
+document.getElementById('requestForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ const msg=[
+  'Hello BellaPharma team, I would like to request an appointment.',
+  '',
+  'Name: '+v('name'),
+  'Phone / WhatsApp: '+v('phone'),
+  'Treatment: '+v('treatment'),
+  'Preferred day: '+v('day'),
+  'Preferred time: '+v('time'),
+  'First visit: '+v('visit'),
+  v('notes') ? 'Notes: '+v('notes') : '',
+  '',
+  'Please confirm availability, price and time. Thank you.'
+ ].filter(Boolean).join('\n');
+ const url='https://wa.me/971529745513?text='+encodeURIComponent(msg);
+ const box=document.getElementById('success');
+ box.style.display='block';
+ box.innerHTML='Thank you, '+v('name').split(' ')[0]+'. Your request is ready. <a href="'+url+'" target="_blank" rel="noopener">Tap here to send it on WhatsApp</a> — our team will confirm your price and time.';
+ box.scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>
