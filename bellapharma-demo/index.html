@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BellaPharma Beauty Center — Appointment Request Demo</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#171114;color:#f7efe9}
+.wrap{max-width:980px;margin:auto;padding:28px 18px 48px}
+.badge{display:inline-block;font-family:Arial,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#2b171d;background:#e8b4b8;padding:8px 12px;border-radius:999px;font-weight:700}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.02;margin:18px 0 10px;font-weight:500}
+h1 em{color:#e8b4b8}.sub{font-family:Arial,sans-serif;color:#d8c8c4;font-size:17px;line-height:1.6;max-width:680px}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;margin-top:28px}@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.card{background:#22181d;border:1px solid #453038;border-radius:22px;padding:24px}
+.card h2{margin:0 0 14px;font-size:24px;font-weight:500}.card p,.card li{font-family:Arial,sans-serif;color:#d8c8c4;line-height:1.6}
+ul{padding-left:18px}label{display:block;font-family:Arial,sans-serif;font-size:14px;margin:14px 0;color:#f0dfda}
+input,select,textarea{width:100%;margin-top:7px;padding:13px 14px;border-radius:12px;border:1px solid #5a414b;background:#171114;color:#fff;font-size:16px}
+button{width:100%;padding:15px;border:0;border-radius:12px;background:#c94f6d;color:#fff;font-size:16px;font-weight:700;cursor:pointer;margin-top:8px}
+.note{font-family:Arial,sans-serif;font-size:13px;color:#b9a5a1;line-height:1.5}
+#done{display:none;background:#233324;border:1px solid #4d7a52;border-radius:14px;padding:16px;font-family:Arial,sans-serif;margin-top:16px;line-height:1.6}
+</style></head><body><main class="wrap">
+<span class="badge">Demo concept — not live booking</span>
+<h1>BellaPharma<br><em>Beauty Center</em></h1>
+<p class="sub">Ladies-only salon inside Union Coop Hypermarket, Hessa Street, Al Barsha 3, Dubai. Open daily 11 AM–10 PM.</p>
+<div class="grid">
+<section class="card"><h2>Request your visit</h2>
+<p>Tell us the treatment and your preferred time first. The BellaPharma team confirms price and availability before your visit — no instant-booking promise.</p>
+<ul><li>Hair colour &amp; extensions</li><li>Nails, facials, lashes &amp; brows</li><li>Ground floor, Shop G01</li><li>Call / WhatsApp +971 52 974 5513</li></ul>
+<p class="note">This demo shows how a client request can arrive complete — treatment, notes and preferred time in one message — instead of several WhatsApp questions.</p></section>
+<section class="card"><h2>Appointment request</h2>
+<form id="f">
+<label>Your name<input required placeholder="Full name"></label>
+<label>Phone / WhatsApp<input required placeholder="+971 ..."></label>
+<label>Treatment<select required><option value="">Choose treatment</option><option>Hair colour</option><option>Hair extensions</option><option>Nails</option><option>Facial</option><option>Lashes</option><option>Brows</option><option>Other</option></select></label>
+<label>Preferred day &amp; time<input required placeholder="e.g. Saturday, 4 PM"></label>
+<label>Notes for the team<textarea rows="3" placeholder="Current hair, shade, first visit, anything we should know"></textarea></label>
+<button type="submit">Send request (demo)</button>
+<div id="done">Thank you — in the live version this request goes straight to the BellaPharma team, who confirm your time and price first.</div>
+</form></section></div></main>
+<script>document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('done').style.display='block';});</script>
+</body></html>
